@@ -14,7 +14,7 @@ Now, it has evolved into a full game engine, providing the essentials for 2D gam
 
 ## Made with Z Engine
 ### Published
-* [ESCAPEAWAY!](https://github.com/SnowmanSixtyFour/EscapeawaySource)
+* [ESCAPEAWAY!](https://github.com/SnowmanSixtyFour/EscapeawayGameJam)
 #### Projects
 * [Between the Lines](https://github.com/SnowmanSixtyFour/BetweenTheLines)
 * [Rental-Tech Booking](https://github.com/SnowmanSixtyFour/RentalTechBooking)
