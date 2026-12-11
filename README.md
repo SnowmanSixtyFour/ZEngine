@@ -12,11 +12,13 @@ Z Engine started development in January 2026 for fun. Over the development of sm
 
 Now, it has evolved into a full game engine, providing the essentials for 2D game development.
 
-### Made with Z Engine
-Below are a list of games made with Z Engine.
-* [Between the Lines](https://github.com/SnowmanSixtyFour/BetweenTheLines)
+## Made with Z Engine
+### Published
 * [ESCAPEAWAY!](https://github.com/SnowmanSixtyFour/EscapeawaySource)
+#### Projects
+* [Between the Lines](https://github.com/SnowmanSixtyFour/BetweenTheLines)
 * [Rental-Tech Booking](https://github.com/SnowmanSixtyFour/RentalTechBooking)
+* [Rollin' Millie](https://github.com/SnowmanSixtyFour/RollinMillie)
 
 ## Special Thanks
 Timothy Lottes - [CRT Filter (Public Domain)](https://github.com/libretro/glsl-shaders/blob/master/crt/shaders/crt-lottes.glsl)
