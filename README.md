@@ -18,7 +18,6 @@ Now, it has evolved into a full game engine, providing the essentials for 2D gam
 #### Projects
 * [Between the Lines](https://github.com/SnowmanSixtyFour/BetweenTheLines)
 * [Rental-Tech Booking](https://github.com/SnowmanSixtyFour/RentalTechBooking)
-* [Rollin' Millie](https://github.com/SnowmanSixtyFour/RollinMillieGameJam)
 
 ## Special Thanks
 Timothy Lottes - [CRT Filter (Public Domain)](https://github.com/libretro/glsl-shaders/blob/master/crt/shaders/crt-lottes.glsl)
